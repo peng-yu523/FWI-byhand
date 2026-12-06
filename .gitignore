@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Generated FWI results and local build products
+fwi_results/
+*.exe
+*.o
+*.obj
+fwi_cpp
+loss.csv
+initial_velocity.csv
+true_velocity.csv
+inverted_velocity.csv
+velocity_iter_*.csv
